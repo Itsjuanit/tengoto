@@ -1,0 +1,17 @@
+{
+  "name": "Tengoto — Inventario Personal",
+  "short_name": "Tengoto",
+  "description": "Inventario personal y control de objetos del hogar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#F8FAFC",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
